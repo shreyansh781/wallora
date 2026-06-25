@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universe of Images | Shreyansh Shukla</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav id="topNav">
+        <button class="nav-btn active" onclick="showPage('home')">Home</button>
+        <button class="nav-btn" onclick="showPage('more')">Explore</button>
+        <button class="nav-btn" onclick="showPage('about')">Creator</button>
+        <button class="nav-btn" onclick="showPage('help')">Help</button>
+    </nav>
+
+    <div class="container">
+
+        <!-- --- HOME PAGE --- -->
+        <div id="home" class="section active">
+            <div class="hero-banner">
+                <!-- Particles Container -->
+                <div id="particles-js" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0;"></div>
+                
+                <div class="hero-content" style="position: relative; z-index: 3;">
+                    <h1>Digital Universe</h1>
+                    <p>Curated visual archives by <span class="highlight">Shreyansh Shukla</span>. Where programming meets the art of AI storytelling.</p>
+                </div>
+            </div>
+
+            <div class="stats-bar">
+                <div class="stat-card continuous-3d">
+                    <h2>JARVIS 1.0</h2>
+                    <p>Python AI Assistant</p>
+                </div>
+                <a href="https://youtube.com/@historyai-x7i?si=HU3d33XgzqTfA_EJ" target="_blank" class="stat-card continuous-3d" style="animation-delay: -2s; text-decoration: none; display: block;">
+                    <h2>HISTORY AI</h2>
+                    <p class="accent-text">YouTube Channel</p>
+                    <p class="desc-text">AI-generated food recipe videos and culinary art.</p>
+                </a>
+                <div class="stat-card continuous-3d" style="animation-delay: -4s;">
+                    <h2>500+</h2>
+                    <p>Cinematic Assets</p>
+                </div>
+            </div>
+
+            <h2 style="text-align:left; margin-bottom:30px; font-size:1.8rem; letter-spacing:2px; font-family: 'Orbitron', sans-serif;">
+                <span style="border-bottom: 2px solid var(--neon-cyan); padding-bottom: 5px; text-shadow: 0 0 10px var(--neon-cyan);">Featured Masterpieces</span>
+            </h2>
+            <div class="grid" id="homeGrid"></div>
+        </div>
+
+        <!-- --- EXPLORE PAGE --- -->
+        <div id="more" class="section">
+            <h1 style="margin-bottom:40px; font-size: clamp(2rem, 5vw, 3rem); font-family: 'Orbitron', sans-serif;">Discover <span class="highlight">Realms</span></h1>
+            <div id="categorySelection" class="grid">
+                <!-- Categories via JS -->
+            </div>
+
+            <div id="galleryDisplay" style="display:none;">
+                <button class="nav-btn" onclick="backToCats()" style="margin-bottom:40px;">← Back to Archives</button>
+                <h2 id="galleryTitle" style="color:var(--neon-cyan); font-size: 3rem; margin-bottom: 30px; text-transform: uppercase; font-family: 'Orbitron', sans-serif; text-shadow: 0 0 15px var(--neon-cyan);"></h2>
+                <div class="grid" id="galleryGrid"></div>
+            </div>
+        </div>
+
+        <!-- --- ABOUT PAGE --- -->
+        <div id="about" class="section">
+            <div class="content-box">
+                <h1 style="color: var(--neon-cyan); font-size: 3.5rem; margin-bottom: 10px; font-family: 'Orbitron', sans-serif; text-shadow: 0 0 10px var(--neon-cyan);">SHREYANSH SHUKLA</h1>
+                <p style="font-size: 1.2rem; margin-bottom: 30px; color: #ccc; letter-spacing: 2px;">DEVELOPER | AI ARTIST | CREATOR</p>
+                <hr style="border: 0; border-top: 1px solid var(--glass-border); margin-bottom: 35px;">
+
+                <p>Namaste! Main <span class="highlight">Shreyansh Shukla</span> hoon. Ek software developer jo code aur creativity ke intersection par kaam karna pasand karta hai. Mera goal hamesha technology ko visually stunning tarike se present karna raha hai.</p>
+
+                <p style="margin-top: 25px;">Maine <span class="highlight">JARVIS 1.0</span> jaisa automation tool design kiya hai jo meri programming skills ko darshata hai, aur <span class="highlight">HISTORY AI</span> ke madhyam se main purane itihaas ko futuristic cinematic visuals mein dhakta hoon.</p>
+
+                <p style="margin-top: 25px;">Yahan is platform par aapko mere vision ki ek jhalak milegi. Har image aur har line of code ek naye perspective ko janm deti hai. Welcome to my world!</p>
+            </div>
+        </div>
+
+        <!-- --- HELP PAGE --- -->
+        <div id="help" class="section">
+            <div class="content-box">
+                <h1 style="margin-bottom: 35px; border-bottom: 1px solid var(--glass-border); padding-bottom: 15px; font-family: 'Orbitron', sans-serif; text-shadow: 0 0 10px var(--neon-purple);">Platform <span class="highlight">Navigation</span></h1>
+
+                <p>1. <span class="highlight">Interactive Galleries:</span> Aap "Explore" mein jaakar kisi bhi category card par click karke uske andar ki saari exclusive images dekh sakte hain.</p>
+
+                <p style="margin-top: 25px;">2. <span class="highlight">Quality Control:</span> Sabhi images Ultra-HD resolution mein hain. Behtar experience ke liye fast internet connection ka use karein.</p>
+
+                <p style="margin-top: 25px;">3. <span class="highlight">Creator Insights:</span> "Creator" section mein jaakar aap mere tech-stack aur future projects ke baare mein jaan sakte hain.</p>
+
+                <p style="margin-top: 25px;">4. <span class="highlight">Smooth Experience:</span> Humne is site ko smooth animations aur fast transitions ke liye optimize kiya hai.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="close-btn" onclick="closeLightbox()">×</span>
+            <img id="lightbox-img" class="lightbox-img" src="" alt="Fullscreen Wallpaper">
+            <div class="lightbox-info">
+                <div>
+                    <h3 id="lightbox-title" style="color:var(--neon-cyan); font-family: 'Orbitron', sans-serif; font-size:1.2rem;">Wallpaper</h3>
+                    <p style="color:#aaa; font-size:0.8rem;">Resolution: Ultra HD (3840x2160)</p>
+                </div>
+                <a id="lightbox-download" class="download-btn" href="#" download>DOWNLOAD 4K</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <footer style="text-align:center; padding:20px; color:#ccc; font-size:0.9rem; border-top:1px solid var(--glass-border); margin-top:40px; font-family: 'Inter', sans-serif; letter-spacing: 1px;">
+    © 2026 Shreyansh Shukla. All Rights Reserved.
+    </footer>
+</body>
+
+</html>
